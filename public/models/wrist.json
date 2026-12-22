@@ -1,0 +1,973 @@
+[
+ {
+  "id": "Radius",
+  "en": "Radius",
+  "layer": "bone",
+  "easy": "노뼈(엄지 쪽 아래팔뼈)",
+  "ko": "요골",
+  "materials": [
+   "Bone",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Ulna",
+  "en": "Ulna",
+  "layer": "bone",
+  "easy": "자뼈(새끼 쪽 아래팔뼈)",
+  "ko": "척골",
+  "materials": [
+   "Bone",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Scaphoid_bone",
+  "en": "Scaphoid bone",
+  "layer": "bone",
+  "easy": "손배뼈",
+  "ko": "주상골",
+  "materials": [
+   "Bone-3",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Lunate_bone",
+  "en": "Lunate bone",
+  "layer": "bone",
+  "easy": "반달뼈",
+  "ko": "월상골",
+  "materials": [
+   "Bone-2",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Triquetrum_bone",
+  "en": "Triquetrum bone",
+  "layer": "bone",
+  "easy": "세모뼈",
+  "ko": "삼각골",
+  "materials": [
+   "Bone-1",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Pisiform_bone",
+  "en": "Pisiform bone",
+  "layer": "bone",
+  "easy": "콩알뼈",
+  "ko": "두상골",
+  "materials": [
+   "Bone-8",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Trapezium_bone",
+  "en": "Trapezium bone",
+  "layer": "bone",
+  "easy": "큰마름뼈",
+  "ko": "대능형골",
+  "materials": [
+   "Bone-7",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Trapezoid_bone",
+  "en": "Trapezoid bone",
+  "layer": "bone",
+  "easy": "작은마름뼈",
+  "ko": "소능형골",
+  "materials": [
+   "Bone-6",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Capitate_bone",
+  "en": "Capitate bone",
+  "layer": "bone",
+  "easy": "알머리뼈",
+  "ko": "유두골",
+  "materials": [
+   "Bone-5",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Hamate_bone",
+  "en": "Hamate bone",
+  "layer": "bone",
+  "easy": "갈고리뼈",
+  "ko": "유구골",
+  "materials": [
+   "Bone-4",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "First_metacarpal_bone",
+  "en": "First metacarpal bone",
+  "layer": "bone",
+  "easy": "손허리뼈(엄지)",
+  "ko": "제1중수골",
+  "materials": [
+   "Bone",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Second_metacarpal_bone",
+  "en": "Second metacarpal bone",
+  "layer": "bone",
+  "easy": "손허리뼈(검지)",
+  "ko": "제2중수골",
+  "materials": [
+   "Bone",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Third_metacarpal_bone",
+  "en": "Third metacarpal bone",
+  "layer": "bone",
+  "easy": "손허리뼈(중지)",
+  "ko": "제3중수골",
+  "materials": [
+   "Bone",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Fourth_metacarpal_bone",
+  "en": "Fourth metacarpal bone",
+  "layer": "bone",
+  "easy": "손허리뼈(약지)",
+  "ko": "제4중수골",
+  "materials": [
+   "Bone",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Fifth_metacarpal_bone",
+  "en": "Fifth metacarpal bone",
+  "layer": "bone",
+  "easy": "손허리뼈(새끼)",
+  "ko": "제5중수골",
+  "materials": [
+   "Bone",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Proximal_phalanx_of_first_finger_of_hand",
+  "en": "Proximal phalanx of first finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(엄지)",
+  "ko": "엄지 근위지골",
+  "materials": [
+   "Bone-6",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Proximal_phalanx_of_second_finger_of_hand",
+  "en": "Proximal phalanx of second finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(검지)",
+  "ko": "검지 근위지골",
+  "materials": [
+   "Bone-6",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Proximal_phalanx_of_third_finger_of_hand",
+  "en": "Proximal phalanx of third finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(중지)",
+  "ko": "중지 근위지골",
+  "materials": [
+   "Bone-6",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Proximal_phalanx_of_fourth_finger_of_hand",
+  "en": "Proximal phalanx of fourth finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(약지)",
+  "ko": "약지 근위지골",
+  "materials": [
+   "Bone-6",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Proximal_phalanx_of_fifth_finger_of_hand",
+  "en": "Proximal phalanx of fifth finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(새끼)",
+  "ko": "새끼 근위지골",
+  "materials": [
+   "Bone-6",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Middle_phalanx_of_second_finger_of_hand",
+  "en": "Middle phalanx of second finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(검지)",
+  "ko": "검지 중위지골",
+  "materials": [
+   "Bone-7",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Middle_phalanx_of_third_finger_of_hand",
+  "en": "Middle phalanx of third finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(중지)",
+  "ko": "중지 중위지골",
+  "materials": [
+   "Bone-7",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Middle_phalanx_of_fourth_finger_of_hand",
+  "en": "Middle phalanx of fourth finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(약지)",
+  "ko": "약지 중위지골",
+  "materials": [
+   "Bone-7",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Middle_phalanx_of_fifth_finger_of_hand",
+  "en": "Middle phalanx of fifth finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(새끼)",
+  "ko": "새끼 중위지골",
+  "materials": [
+   "Bone-7",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Distal_phalanx_of_first_finger_of_hand",
+  "en": "Distal phalanx of first finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(엄지)",
+  "ko": "엄지 원위지골",
+  "materials": [
+   "Bone-8",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Distal_phalanx_of_second_finger_of_hand",
+  "en": "Distal phalanx of second finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(검지)",
+  "ko": "검지 원위지골",
+  "materials": [
+   "Bone-8",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Distal_phalanx_of_third_finger_of_hand",
+  "en": "Distal phalanx of third finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(중지)",
+  "ko": "중지 원위지골",
+  "materials": [
+   "Bone-8",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Distal_phalanx_of_fourth_finger_of_hand",
+  "en": "Distal phalanx of fourth finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(약지)",
+  "ko": "약지 원위지골",
+  "materials": [
+   "Bone-8",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Distal_phalanx_of_fifth_finger_of_hand",
+  "en": "Distal phalanx of fifth finger of hand",
+  "layer": "bone",
+  "easy": "손가락뼈(새끼)",
+  "ko": "새끼 원위지골",
+  "materials": [
+   "Bone-8",
+   "Cartilage"
+  ]
+ },
+ {
+  "id": "Median_nerve",
+  "en": "Median nerve",
+  "layer": "ligament",
+  "easy": "손목 가운데 신경(정중신경)",
+  "ko": "정중신경",
+  "materials": [
+   "Nerve-2"
+  ]
+ },
+ {
+  "id": "Common_palmar_digital_branches_of_median_nerve",
+  "en": "Common palmar digital branches of median nerve",
+  "layer": "ligament",
+  "easy": "정중신경 손바닥 가지",
+  "ko": "정중신경 총수장지신경",
+  "materials": [
+   "Nerve-2"
+  ]
+ },
+ {
+  "id": "Proper_palmar_digital_branches_of_median_nerve",
+  "en": "Proper palmar digital branches of median nerve",
+  "layer": "ligament",
+  "easy": "정중신경 손가락 가지",
+  "ko": "정중신경 고유수장지신경",
+  "materials": [
+   "Nerve-2"
+  ]
+ },
+ {
+  "id": "Ulnar_nerve",
+  "en": "Ulnar nerve",
+  "layer": "ligament",
+  "easy": "새끼 쪽 신경(척골신경)",
+  "ko": "척골신경",
+  "materials": [
+   "Nerve-6"
+  ]
+ },
+ {
+  "id": "Superficial_branch_of_ulnar_nerve",
+  "en": "Superficial branch of ulnar nerve",
+  "layer": "ligament",
+  "easy": "척골신경 얕은 가지",
+  "ko": "척골신경 천지",
+  "materials": [
+   "Nerve-6"
+  ]
+ },
+ {
+  "id": "Deep_branch_of_ulnar_nerve",
+  "en": "Deep branch of ulnar nerve",
+  "layer": "ligament",
+  "easy": "척골신경 깊은 가지",
+  "ko": "척골신경 심지",
+  "materials": [
+   "Nerve-6"
+  ]
+ },
+ {
+  "id": "Superficial_branch_of_radial_nerve",
+  "en": "Superficial branch of radial nerve",
+  "layer": "ligament",
+  "easy": "엄지 쪽 감각신경",
+  "ko": "요골신경 천지",
+  "materials": [
+   "Nerve-1"
+  ]
+ },
+ {
+  "id": "Flexor_retinaculum_of_wrist",
+  "en": "Flexor retinaculum of wrist",
+  "layer": "ligament",
+  "easy": "손목터널 지붕 인대",
+  "ko": "굴근지대(횡수근인대)",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Extensor_retinaculum_of_wrist",
+  "en": "Extensor retinaculum of wrist",
+  "layer": "ligament",
+  "easy": "손등 쪽 힘줄 고정띠",
+  "ko": "신근지대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Tendon_sheath_-_abd_pollicis_longus_-_ext_pollicis_brevis",
+  "en": "Tendon sheath - abd. pollicis longus - ext. pollicis brevis",
+  "layer": "ligament",
+  "easy": "엄지 힘줄집",
+  "ko": "제1 신전구획 건초(장무지외전근·단무지신근)",
+  "materials": [
+   "Articular capsule"
+  ]
+ },
+ {
+  "id": "Synovial_sheaths_of_digits_of_hand",
+  "en": "Synovial sheaths of digits of hand",
+  "layer": "ligament",
+  "easy": "손가락 힘줄집",
+  "ko": "수지 굴근 활액초",
+  "materials": [
+   "Articular capsule"
+  ]
+ },
+ {
+  "id": "Articular_disc_of_distal_radio-ulnar_joint",
+  "en": "Articular disc of distal radio-ulnar joint",
+  "layer": "ligament",
+  "easy": "손목 삼각연골",
+  "ko": "삼각섬유연골(TFC, 관절원판)",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Ulnar_collateral_ligament_of_wrist_joint",
+  "en": "Ulnar collateral ligament of wrist joint",
+  "layer": "ligament",
+  "easy": "손목 새끼 쪽 인대",
+  "ko": "척측측부인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Radial_collateral_ligament_of_wrist_joint",
+  "en": "Radial collateral ligament of wrist joint",
+  "layer": "ligament",
+  "easy": "손목 엄지 쪽 인대",
+  "ko": "요측측부인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Palmar_radio-ulnar_ligament",
+  "en": "Palmar radio-ulnar ligament",
+  "layer": "ligament",
+  "easy": "노뼈-자뼈 인대(손바닥 쪽)",
+  "ko": "장측 요척인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Ulnolunate_ligament",
+  "en": "Ulnolunate ligament",
+  "layer": "ligament",
+  "easy": "자뼈-반달뼈 인대",
+  "ko": "척골월상인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Ulnotriquetral_ligament",
+  "en": "Ulnotriquetral ligament",
+  "layer": "ligament",
+  "easy": "자뼈-세모뼈 인대",
+  "ko": "척골삼각인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Dorsal_radiocarpal_ligament",
+  "en": "Dorsal radiocarpal ligament",
+  "layer": "ligament",
+  "easy": "손등 쪽 손목 인대",
+  "ko": "배측 요수근인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Dorsal_intercarpal_ligaments",
+  "en": "Dorsal intercarpal ligaments",
+  "layer": "ligament",
+  "easy": "손목뼈 사이 인대(손등 쪽)",
+  "ko": "배측 수근간인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Radioscaphocapitate_ligament",
+  "en": "Radioscaphocapitate ligament",
+  "layer": "ligament",
+  "easy": "노뼈-손배뼈-알머리뼈 인대",
+  "ko": "요주상유두인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Radiate_carpal_ligament",
+  "en": "Radiate carpal ligament",
+  "layer": "ligament",
+  "easy": "손바닥 쪽 손목 인대",
+  "ko": "방사수근인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Scapholunate_interosseous_ligament",
+  "en": "Scapholunate interosseous ligament",
+  "layer": "ligament",
+  "easy": "손배뼈-반달뼈 사이 인대",
+  "ko": "주상월상 골간인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Lunotriquetral_interosseous_ligament",
+  "en": "Lunotriquetral interosseous ligament",
+  "layer": "ligament",
+  "easy": "반달뼈-세모뼈 사이 인대",
+  "ko": "월상삼각 골간인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Pisohamate_ligament",
+  "en": "Pisohamate ligament",
+  "layer": "ligament",
+  "easy": "콩알뼈-갈고리뼈 인대",
+  "ko": "두상유구인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Dorsal_carpometacarpal_ligaments",
+  "en": "Dorsal carpometacarpal ligaments",
+  "layer": "ligament",
+  "easy": "손목-손허리뼈 인대(손등 쪽)",
+  "ko": "배측 수근중수인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Palmar_carpometacarpal_ligaments",
+  "en": "Palmar carpometacarpal ligaments",
+  "layer": "ligament",
+  "easy": "손목-손허리뼈 인대(손바닥 쪽)",
+  "ko": "장측 수근중수인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Collateral_metacarpophalangeal_ligaments",
+  "en": "Collateral metacarpophalangeal ligaments",
+  "layer": "ligament",
+  "easy": "손가락 첫 관절 옆 인대",
+  "ko": "중수지절 측부인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Collateral_interphalangeal_ligaments_of_hand",
+  "en": "Collateral interphalangeal ligaments of hand",
+  "layer": "ligament",
+  "easy": "손가락 마디 옆 인대",
+  "ko": "지절간 측부인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Deep_transverse_metacarpal_ligament",
+  "en": "Deep transverse metacarpal ligament",
+  "layer": "ligament",
+  "easy": "손허리뼈 연결 인대",
+  "ko": "심횡중수인대",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Interosseous_membrane_of_forearm",
+  "en": "Interosseous membrane of forearm",
+  "layer": "ligament",
+  "easy": "아래팔뼈 사이 막",
+  "ko": "전완 골간막",
+  "materials": [
+   "Ligament"
+  ]
+ },
+ {
+  "id": "Palmaris_longus_muscle",
+  "en": "Palmaris longus muscle",
+  "layer": "muscle_sup",
+  "easy": "손바닥 긴 근육",
+  "ko": "장장근",
+  "materials": [
+   "Flexion hand/foot",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Flexor_carpi_radialis",
+  "en": "Flexor carpi radialis",
+  "layer": "muscle_sup",
+  "easy": "손목 굽히는 근육(엄지 쪽)",
+  "ko": "요측수근굴근",
+  "materials": [
+   "Flexion hand/foot",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Humeral_head_of_flexor_carpi_ulnaris",
+  "en": "Humeral head of flexor carpi ulnaris",
+  "layer": "muscle_sup",
+  "easy": "손목 굽히는 근육(새끼 쪽)",
+  "ko": "척측수근굴근",
+  "materials": [
+   "Flexion hand/foot",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Ulnar_head_of_flexor_carpi_ulnaris",
+  "en": "Ulnar head of flexor carpi ulnaris",
+  "layer": "muscle_sup",
+  "easy": "손목 굽히는 근육(새끼 쪽)",
+  "ko": "척측수근굴근",
+  "materials": [
+   "Flexion hand/foot",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Brachioradialis_muscle",
+  "en": "Brachioradialis muscle",
+  "layer": "muscle_sup",
+  "easy": "아래팔 바깥 굵은 근육",
+  "ko": "완요골근",
+  "materials": [
+   "Flexion",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Extensor_carpi_radialis_longus",
+  "en": "Extensor carpi radialis longus",
+  "layer": "muscle_sup",
+  "easy": "손목 펴는 근육(엄지 쪽, 긴)",
+  "ko": "장요측수근신근",
+  "materials": [
+   "Extension hand/foot",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Extensor_carpi_radialis_brevis",
+  "en": "Extensor carpi radialis brevis",
+  "layer": "muscle_sup",
+  "easy": "손목 펴는 근육(엄지 쪽, 짧은)",
+  "ko": "단요측수근신근",
+  "materials": [
+   "Extension hand/foot",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Extensor_digitorum",
+  "en": "Extensor digitorum",
+  "layer": "muscle_sup",
+  "easy": "손가락 펴는 근육",
+  "ko": "총지신근",
+  "materials": [
+   "Extensor extremities",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Extensor_digiti_minimi",
+  "en": "Extensor digiti minimi",
+  "layer": "muscle_sup",
+  "easy": "새끼손가락 펴는 근육",
+  "ko": "소지신근",
+  "materials": [
+   "Extensor extremities",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Humeral_head_of_extensor_carpi_ulnaris",
+  "en": "Humeral head of extensor carpi ulnaris",
+  "layer": "muscle_sup",
+  "easy": "손목 펴는 근육(새끼 쪽)",
+  "ko": "척측수근신근",
+  "materials": [
+   "Extension hand/foot",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Ulnar_head_of_extensor_carpi_ulnaris",
+  "en": "Ulnar head of extensor carpi ulnaris",
+  "layer": "muscle_sup",
+  "easy": "손목 펴는 근육(새끼 쪽)",
+  "ko": "척측수근신근",
+  "materials": [
+   "Trapezius",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Abductor_pollicis_brevis",
+  "en": "Abductor pollicis brevis",
+  "layer": "muscle_sup",
+  "easy": "엄지 두덩 근육(벌림)",
+  "ko": "단무지외전근",
+  "materials": [
+   "Abductor",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Superficial_head_of_flexor_pollicis_brevis",
+  "en": "Superficial head of flexor pollicis brevis",
+  "layer": "muscle_sup",
+  "easy": "엄지 두덩 근육(굽힘)",
+  "ko": "단무지굴근 천두",
+  "materials": [
+   "Flexion fingers",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Abductor_digiti_minimi_of_hand",
+  "en": "Abductor digiti minimi of hand",
+  "layer": "muscle_sup",
+  "easy": "새끼 두덩 근육(벌림)",
+  "ko": "소지외전근",
+  "materials": [
+   "Abductor",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Flexor_digiti_minimi_of_hand",
+  "en": "Flexor digiti minimi of hand",
+  "layer": "muscle_sup",
+  "easy": "새끼 두덩 근육(굽힘)",
+  "ko": "소지굴근",
+  "materials": [
+   "Flexion fingers",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Abductor_pollicis_longus",
+  "en": "Abductor pollicis longus",
+  "layer": "muscle_deep",
+  "easy": "엄지 벌리는 긴 근육",
+  "ko": "장무지외전근",
+  "materials": [
+   "Abductor",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Extensor_pollicis_brevis",
+  "en": "Extensor pollicis brevis",
+  "layer": "muscle_deep",
+  "easy": "엄지 펴는 근육(짧은)",
+  "ko": "단무지신근",
+  "materials": [
+   "Extensor extremities",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Extensor_pollicis_longus",
+  "en": "Extensor pollicis longus",
+  "layer": "muscle_deep",
+  "easy": "엄지 펴는 근육(긴)",
+  "ko": "장무지신근",
+  "materials": [
+   "Extensor extremities",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Extensor_indicis",
+  "en": "Extensor indicis",
+  "layer": "muscle_deep",
+  "easy": "검지 펴는 근육",
+  "ko": "시지신근",
+  "materials": [
+   "Extensor extremities",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Humero-ulnar_head_of_flexor_digitorum_superficialis",
+  "en": "Humero-ulnar head of flexor digitorum superficialis",
+  "layer": "muscle_deep",
+  "easy": "손가락 굽히는 힘줄(얕은)",
+  "ko": "천지굴근",
+  "materials": [
+   "Flexion fingers",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Radial_head_of_flexor_digitorum_superficialis",
+  "en": "Radial head of flexor digitorum superficialis",
+  "layer": "muscle_deep",
+  "easy": "손가락 굽히는 힘줄(얕은)",
+  "ko": "천지굴근",
+  "materials": [
+   "Flexion fingers",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Flexor_digitorum_profundus",
+  "en": "Flexor digitorum profundus",
+  "layer": "muscle_deep",
+  "easy": "손가락 굽히는 힘줄(깊은)",
+  "ko": "심지굴근",
+  "materials": [
+   "Flexion fingers",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Flexor_pollicis_longus",
+  "en": "Flexor pollicis longus",
+  "layer": "muscle_deep",
+  "easy": "엄지 굽히는 힘줄",
+  "ko": "장무지굴근",
+  "materials": [
+   "Flexion fingers",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Pronator_quadratus",
+  "en": "Pronator quadratus",
+  "layer": "muscle_deep",
+  "easy": "아래팔 돌리는 네모 근육",
+  "ko": "방형회내근",
+  "materials": [
+   "Internal rotator",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Opponens_pollicis_muscle",
+  "en": "Opponens pollicis muscle",
+  "layer": "muscle_deep",
+  "easy": "엄지 맞대는 근육",
+  "ko": "무지대립근",
+  "materials": [
+   "Adductor",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Deep_head_of_flexor_pollicis_brevis",
+  "en": "Deep head of flexor pollicis brevis",
+  "layer": "muscle_deep",
+  "easy": "엄지 두덩 깊은 근육",
+  "ko": "단무지굴근 심두",
+  "materials": [
+   "Flexion fingers",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Oblique_head_of_adductor_pollicis",
+  "en": "Oblique head of adductor pollicis",
+  "layer": "muscle_deep",
+  "easy": "엄지 모으는 근육",
+  "ko": "무지내전근 사두",
+  "materials": [
+   "Adductor",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Transverse_head_of_adductor_pollicis",
+  "en": "Transverse head of adductor pollicis",
+  "layer": "muscle_deep",
+  "easy": "엄지 모으는 근육",
+  "ko": "무지내전근 횡두",
+  "materials": [
+   "Adductor",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Opponens_digiti_minimi_muscle_of_hand",
+  "en": "Opponens digiti minimi muscle of hand",
+  "layer": "muscle_deep",
+  "easy": "새끼 맞대는 근육",
+  "ko": "소지대립근",
+  "materials": [
+   "Adductor",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Lumbrical_muscles_of_hand",
+  "en": "Lumbrical muscles of hand",
+  "layer": "muscle_deep",
+  "easy": "손바닥 작은 근육",
+  "ko": "충양근",
+  "materials": [
+   "Flexion fingers",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Dorsal_interossei_muscles_of_hand",
+  "en": "Dorsal interossei muscles of hand",
+  "layer": "muscle_deep",
+  "easy": "손허리뼈 사이 근육(손등 쪽)",
+  "ko": "배측골간근",
+  "materials": [
+   "Abductor",
+   "Tendon"
+  ]
+ },
+ {
+  "id": "Palmar_interossei_muscles",
+  "en": "Palmar interossei muscles",
+  "layer": "muscle_deep",
+  "easy": "손허리뼈 사이 근육(손바닥 쪽)",
+  "ko": "장측골간근",
+  "materials": [
+   "Adductor",
+   "Tendon"
+  ]
+ }
+]

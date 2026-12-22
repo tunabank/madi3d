@@ -53,7 +53,7 @@ function baseColor(layer, mat) {
   if (mat === 'Teeth') return 0xf6f3ea;
   if (/^(Teeth-roots|Dentine)/.test(mat)) return 0xe8dcc0;
   if (mat === 'White matter' || mat === 'Fascia') return 0xf2d675; // 척수·신경 주머니
-  if (mat === 'Nerve') return 0xf5c542;
+  if (/^Nerve/.test(mat)) return 0xf5c542;
   if (mat === 'Cartilage') return 0x8ec9e6;
   if (mat === 'Tendon') return 0xe6dfcb;
   if (mat === 'Ligament') return 0xd9c27a;
@@ -180,18 +180,21 @@ function refresh() {
 
 // ---------- 카메라 ----------
 let camGoal = null;
-function lookFrom(dir, dist) {
-  camGoal = { dir: new THREE.Vector3(...dir).normalize(), dist: dist ?? state.region.cfg.viewDist };
+// offset: 화면 중심을 부위 중심에서 옮길 거리(m) — 예: 손가락 쪽을 볼 때 아래로
+function lookFrom(dir, dist, offset) {
+  const cfg = state.region.cfg;
+  const target = state.region.center.clone().add(new THREE.Vector3(...(offset ?? cfg.viewOffset ?? [0, 0, 0])));
+  camGoal = { dir: new THREE.Vector3(...dir).normalize(), dist: dist ?? cfg.viewDist, target };
 }
 // 몸 속을 뚫고 지나가지 않도록 중심을 기준으로 빙 돌아서 이동
 function stepCamera() {
   if (!camGoal || !state.region) return;
-  controls.target.lerp(state.region.center, 0.15);
+  controls.target.lerp(camGoal.target, 0.15);
   const off = camera.position.clone().sub(controls.target);
   const d = off.length();
   const dir = off.normalize().lerp(camGoal.dir, 0.12).normalize();
   camera.position.copy(controls.target).addScaledVector(dir, d + (camGoal.dist - d) * 0.12);
-  if (dir.angleTo(camGoal.dir) < 0.003 && Math.abs(d - camGoal.dist) < 0.002) camGoal = null;
+  if (dir.angleTo(camGoal.dir) < 0.003 && Math.abs(d - camGoal.dist) < 0.002 && controls.target.distanceTo(camGoal.target) < 0.001) camGoal = null;
 }
 controls.addEventListener('start', () => { camGoal = null; });
 
@@ -221,7 +224,7 @@ function applyPreset(p) {
   state.preset = p; state.selected = null;
   if (p) {
     state.stage = p.stage;
-    lookFrom(p.view, p.dist);
+    lookFrom(p.view, p.dist, p.offset ?? [0, 0, 0]);
     if (p.posture && state.region.anim) poseTo(Math.max(0, poseIndex(p.posture)));
     if (p.motion === 'play' && state.region.anim) playAnim();
     showInfo(p.title, p.sub, p.desc, p.en);

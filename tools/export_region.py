@@ -1,5 +1,5 @@
 """Z-Anatomy Startup.blend에서 한 부위의 구조물만 뽑아 <부위>_raw.glb + <부위>.json으로 내보낸다.
-사용: python3 tools/export_region.py <부위: knee|shoulder> <Startup.blend> <출력폴더>
+사용: python3 tools/export_region.py <부위> <Startup.blend> <출력폴더>
 부위별 구조물 목록은 tools/regions/<부위>.py
 """
 import bpy, json, sys, os, importlib.util
@@ -11,20 +11,26 @@ PARTS = mod.PARTS
 os.makedirs(out, exist_ok=True)
 bpy.ops.wm.open_mainfile(filepath=src)
 
+for cname, r in getattr(mod, "CURVE_RADIUS", {}).items():  # 신경 굵기 조정
+    bpy.data.objects[cname].data.bevel_depth = r
+for name, *_ in PARTS:  # 곡선은 단면을 덜 촘촘하게(파일 크기)
+    o = bpy.data.objects.get(name)
+    if o and o.type == "CURVE":
+        o.data.bevel_resolution = min(o.data.bevel_resolution, 2)
 dg = bpy.context.evaluated_depsgraph_get()
 scene = bpy.context.scene
 baked, meta, missing = [], [], []
 baked_meshes = {}
 for name, layer, easy, ko in PARTS:
     o = bpy.data.objects.get(name)
-    if o is None or o.type != "MESH":
+    if o is None or o.type not in ("MESH", "CURVE"):  # 신경·혈관은 CURVE
         missing.append(name); continue
     me = bpy.data.meshes.new_from_object(o.evaluated_get(dg), depsgraph=dg)  # 모디파이어 적용
     me.transform(o.matrix_world)  # 월드 좌표로 굽기
     baked_meshes[name] = me
     # 화면에서 쓰는 id: 오른쪽(.r)은 그냥, 왼쪽(.l)은 끝에 _L (three.js가 이름의 '.'을 지우므로)
     base = name[:-2] + " L" if name.endswith(".l") else name[:-2] if name.endswith(".r") else name
-    nid = base.replace(" ", "_")
+    nid = base.replace(" ", "_").replace(".", "")
     me.name = nid
     no = bpy.data.objects.new(nid, me)
     baked.append(no)

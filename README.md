@@ -1,7 +1,7 @@
 # Madi 3D
 
 진료실에서 환자에게 관절 구조와 질환을 보여주는 three.js 웹앱 (서울마디튼튼의원).
-현재 부위: **무릎, 어깨, 팔꿈치, 목, 허리, 발목** (주소 끝에 `#knee`, `#shoulder`, `#elbow`, `#neck`, `#lumbar`, `#ankle`을 붙이면 해당 부위로 바로 열림)
+현재 부위: **무릎, 어깨, 팔꿈치, 손목, 목, 허리, 발목** (주소 끝에 `#knee`, `#shoulder`, `#elbow`, `#wrist`, `#neck`, `#lumbar`, `#ankle`을 붙이면 해당 부위로 바로 열림)
 
 목·허리에는 **자세 애니메이션**이 있습니다. 목은 정상 → 일자목 → 거북목, 허리는 정상 → 일자허리(요추 전만 감소 + 골반 후방경사)입니다. 경추를 분절마다 돌리고(거북목: 중·하부 경추 굴곡 + 상부 경추 신전), 근육·인대·디스크는 높이에 따라 함께 휘게 했습니다. 화면의 전만각·머리 이동 거리·골반 기울기는 3D 모델 기준 근사값입니다.
 
@@ -38,7 +38,7 @@ npm run build    # dist/ 생성 → Vercel에 그대로 배포
 | 경로 | 내용 |
 | --- | --- |
 | `src/main.js` | 뷰어 (부위 전환, 층 벗기기, 시점, 터치 이름 보기(한글·영어), 강조) |
-| `src/regions/knee.js`, `shoulder.js`, `elbow.js`, `neck.js`, `lumbar.js`, `ankle.js` | **부위 설정 + 질환 프리셋** — 문구·강조 부위·시점을 여기서 고침 |
+| `src/regions/knee.js`, `shoulder.js`, `elbow.js`, `wrist.js`, `neck.js`, `lumbar.js`, `ankle.js` | **부위 설정 + 질환 프리셋** — 문구·강조 부위·시점을 여기서 고침 |
 | `src/regions/index.js` | 부위 목록 (탭 순서) |
 | `src/motion.js` | 관절 움직임 애니메이션 (뼈 회전 + 거리 기반 근육 변형, 예: 어깨 외전, 무릎 굴곡) |
 | `src/posture.js` | 척추 자세 애니메이션 공용 (척추 회전 체인 + 연조직 변형, 자세·수치는 부위 설정에서) |
@@ -61,6 +61,8 @@ npx @gltf-transform/cli meshopt build/shoulder_raw.glb public/models/shoulder.gl
 cp build/shoulder.json public/models/
 ```
 
+신경은 원본에 곡선(CURVE)으로 들어 있어 추출 스크립트가 메시로 바꿉니다. 굵기는 목록 파일의 `CURVE_RADIUS`로 조절합니다(원본은 지름 1mm라 너무 가늚).
+
 새 부위는 `tools/regions/<부위>.py`(구조물 목록)와 `src/regions/<부위>.js`(시점·프리셋)를 만들고
 `src/regions/index.js`에 등록하면 됩니다.
 
@@ -71,7 +73,7 @@ cp build/shoulder.json public/models/
     (https://github.com/Z-Anatomy/Models-of-human-anatomy)
   - 그 원본: "BodyParts3D, © The Database Center for Life Science, CC BY-SA 2.1 Japan"
     (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html)
-  - 수정 내용: 부위별(오른쪽 무릎·어깨·팔꿈치·발목, 목, 허리) 구조물만 추출, 모디파이어 적용, 압축, 한국어 이름 추가
+  - 수정 내용: 부위별(오른쪽 무릎·어깨·팔꿈치·손목·발목, 목, 허리) 구조물만 추출, 모디파이어 적용, 압축, 한국어 이름 추가
 - 이 모델을 재배포하거나 고쳐서 배포할 때는 위 출처 표기를 유지하고 같은 CC BY-SA 4.0으로 공개해야 합니다.
 - 앱 화면의 "출처" 버튼에도 같은 내용이 들어 있습니다.
 - 질환 설명 문구(`src/regions/*.js`)는 프로토타입용 초안이며 원장 검수가 필요합니다.
