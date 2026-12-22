@@ -12,6 +12,18 @@ const FRONT_SOFT = [
 
 const PRESETS = [
   {
+    id: 'flex',
+    en: 'Knee flexion and extension',
+    title: '무릎 굽혔다 펴기',
+    sub: '굴곡·신전 애니메이션',
+    stage: 2,
+    noGhost: true,
+    motion: 'play', // 누르면 0→120°→0 재생
+    view: [-1, 0.05, 0.1],
+    dist: 0.85,
+    desc: '무릎을 굽히면 정강이뼈가 허벅지뼈 끝(둥근 관절면)을 따라 뒤로 돌아가고, 무릎뼈는 허벅지뼈 앞쪽 홈을 타고 아래로 내려가요. 십자인대와 연골판이 그 사이에서 함께 움직이는 모습을 볼 수 있어요.',
+  },
+  {
     id: 'acl',
     en: 'ACL tear',
     title: '앞 십자인대 파열',
@@ -94,5 +106,28 @@ export default {
     ['뒤', [-0.1, 0.1, -1]], ['위', [0.1, 1, 0.35]],
   ],
   soft: [],
+  // 무릎 굽혔다 펴기 애니메이션 — 허벅지뼈는 고정, 정강이뼈·종아리뼈가 무릎 축으로 돌고 무릎뼈는 일부만 따라감
+  motion: {
+    panelTitle: '무릎 굽혔다 펴기',
+    moving: ['Tibia', 'Fibula'],
+    fixed: ['Femur'],
+    // 무릎뼈(와 그 앞 물주머니)는 허벅지뼈 앞 활차 곡면을 타고 내려가도록: 회전 중심을 앞쪽(허벅지뼈 끝 가운데)으로 옮기고 65%만 회전
+    partial: {
+      Patella: { f: 0.65, offset: [0, 0.005, 0.033] },
+      Subcutaneous_prepatellar_bursa: { f: 0.65, offset: [0, 0.005, 0.033] },
+    },
+    follow: ['Medial_meniscus', 'Lateral_meniscus', 'Transverse_ligament_of_knee'], // 연골판은 정강이뼈와 함께
+    pivot: { center: ['Medial_meniscus', 'Lateral_meniscus'], offset: [0, 0.022, 0] }, // 연골판 중심에서 2.2cm 위 = 후방 대퇴과 원의 중심 근처 (뒤·아래 관절면에서 각각 약 2cm)
+    axis: [1, 0, 0], // 좌우 축, + = 굽힘(정강이가 뒤로)
+    moveClip: true, // 정강이 쪽 자르는 면도 함께 돌려서 굽혀도 같은 길이만 보이게
+    poses: [0, 30, 60, 90, 120].map(deg => ({ label: `${deg}°`, deg })),
+    playBack: true,
+    playHold: 0.1,
+    playSpeed: 0.8,
+    readout: ({ deg }) => [
+      `무릎 굽힌 각도 ${deg.toFixed(0)}°`,
+      deg < 5 ? '쭉 편 상태' : deg < 90 ? '굽히는 중' : '깊게 굽힘',
+    ],
+  },
   presets: PRESETS,
 };

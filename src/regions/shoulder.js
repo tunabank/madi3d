@@ -115,6 +115,7 @@ export default {
     fixed: ['Scapula', 'Clavicle'],
     pivot: { socket: 'Glenoid_labrum', radius: 0.025 }, // 관절와 중심에서 위팔뼈 머리 중심까지
     axis: [0, 0, -1], // 앞뒤 축, 오른팔이 바깥(-x)으로 올라가는 방향
+    inwardLimit: 0.05, // 몸 안쪽 5cm 넘는 근육(대흉근·광배근 안쪽)은 고정
     poses: [0, 30, 60, 90, 120].map(deg => ({ label: `${deg}°`, deg })), // 30° 간격이라 재생 속도가 일정
     playBack: true, // 올렸다가 다시 내리기
     playHold: 0.1,
