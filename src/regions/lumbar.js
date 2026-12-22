@@ -2,7 +2,7 @@
 // 질환 문구는 원장님이 직접 고치거나 항목을 추가하는 곳
 // stage: 0=겉근육부터 보기, 1=속근육부터, 2=디스크·인대부터, 3=뼈만
 // view: 카메라 방향 [x, y, z]  (-x=오른쪽 옆, +z=앞, -z=뒤, +y=위)
-// noGhost: 벗긴 층을 흐리게도 남기지 않음 / posture: 'normal' | 'flat'(일자허리)
+// noGhost: 벗긴 층을 흐리게도 남기지 않음 / clip: 자르는 거리 바꾸기(아래 clip과 같은 순서) / posture: 'normal' | 'flat'(일자허리)
 
 const both = (ids) => ids.flatMap(id => [id, `${id}_L`]);
 const ERECTOR = both(['Iliocostalis_lumborum_muscle', 'Longissimus_thoracis_muscle', 'Spinalis_thoracis_muscle']);
@@ -31,10 +31,26 @@ const PRESETS = [
     posture: 'normal',
     noGhost: true,
     highlight: ['Intervertebral_disc_L4-L5', 'Intervertebral_disc_L5-S1'],
-    hide: ['Anterior_longitudinal_ligament', ...BACK_LIGS, ...both(['Iliolumbar_ligament']), 'Hip_bone'], // 오른쪽 골반뼈가 L5-S1을 가려서 숨김
+    hide: ['Anterior_longitudinal_ligament', ...BACK_LIGS, ...both(['Iliolumbar_ligament', 'Femoral_nerve']), 'Hip_bone'], // 오른쪽 골반뼈가 L5-S1을 가려서 숨김
     view: [-1, 0.05, 0.15],
     dist: 0.6,
     desc: '허리뼈 사이의 쿠션(디스크)이 뒤로 밀려 나와 신경을 누르면 허리·엉덩이·다리가 아프거나 저려요. 90% 이상이 4-5번 허리뼈 사이와 5번 허리뼈-엉치뼈 사이에서 생겨요. (노란색: 신경이 들어 있는 주머니, 오른쪽 골반뼈는 숨김)',
+  },
+  {
+    id: 'sciatica',
+    en: 'Sciatica (lumbosacral radiculopathy)',
+    title: '좌골신경통',
+    sub: '허리 때문에 다리가 저린 이유',
+    stage: 2,
+    posture: 'normal',
+    noGhost: true,
+    highlight: ['Sciatic_nerve', 'Intervertebral_disc_L4-L5', 'Intervertebral_disc_L5-S1'],
+    hide: ['Anterior_longitudinal_ligament', ...BACK_LIGS, ...both(['Iliolumbar_ligament', 'Femoral_nerve'])],
+    view: [-0.75, 0.1, -0.7],
+    dist: 1.0,
+    offset: [0, -0.13, 0],
+    clip: [0.12, 0.5], // 위는 짧게, 아래는 허벅지 끝까지 보이게
+    desc: '허리 아래쪽에서 나온 신경들이 모여 몸에서 가장 큰 신경인 좌골신경(빨간색)이 되고, 엉덩이를 지나 다리 뒤로 내려가요. 그래서 허리에서 신경이 눌리면 허리보다 엉덩이와 다리가 아프거나 저릴 수 있어요. 가장 흔한 원인은 허리 디스크예요.',
   },
   {
     id: 'stenosis',
@@ -45,7 +61,7 @@ const PRESETS = [
     posture: 'normal',
     noGhost: true,
     highlight: ['Ligamenta_flava'],
-    hide: ['Interspinous_ligaments', 'Supraspinous_ligament', 'Anterior_longitudinal_ligament'],
+    hide: ['Interspinous_ligaments', 'Supraspinous_ligament', 'Anterior_longitudinal_ligament', ...both(['Femoral_nerve'])],
     view: [-0.8, 0.35, -0.6],
     dist: 0.6,
     desc: '신경이 지나가는 통로(척추관)가 좁아져 신경을 누르는 병이에요. 디스크가 튀어나오거나 낮아지고, 뒤쪽 노란 인대(황색인대, 빨간 부분)가 두꺼워지고, 관절에 뼈가 자라면서 생겨요. 60세 이상에서 많아요.',
@@ -92,7 +108,7 @@ export default {
   centerIds: ['Intervertebral_disc_L1-L2', 'Intervertebral_disc_L5-S1', 'Vertebra_L3'],
   // 위 0.22m, 아래 0.25m(골반·허벅지 위쪽), 좌우 0.2m 넘는 부분은 자름
   clip: [{ n: [0, 1, 0], o: 0.22 }, { n: [0, -1, 0], o: 0.25 }, { n: [1, 0, 0], o: 0.2 }, { n: [-1, 0, 0], o: 0.2 }],
-  ligamentLabel: '디스크·인대',
+  ligamentLabel: '디스크·신경',
   viewDist: 1.15,
   views: [
     ['옆', [-1, 0.05, 0.05]], ['뒤', [-0.1, 0.1, -1]], ['비스듬히', [-0.75, 0.2, -0.65]], ['앞', [0.05, 0.05, 1]],

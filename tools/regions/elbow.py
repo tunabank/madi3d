@@ -19,6 +19,13 @@ PARTS = [
     ("Bicipitoradial bursa.r", "ligament", "이두근 힘줄 아래 물주머니", "이두요골 점액낭"),
     ("Subtendinous bursa of triceps brachii muscle.r", "ligament", "삼두근 힘줄 아래 물주머니", "삼두근 건하 점액낭"),
 
+    # --- 신경 ---
+    ("Ulnar nerve.r", "ligament", "팔꿈치 안쪽 신경(척골신경)", "척골신경"),
+    ("Median nerve.r", "ligament", "팔 가운데 신경(정중신경)", "정중신경"),
+    ("Radial nerve.r", "ligament", "팔 바깥쪽 신경(요골신경)", "요골신경"),
+    ("Superficial branch of radial nerve.r", "ligament", "요골신경 얕은 가지", "요골신경 천지"),
+    ("Deep branch of radial nerve.r", "ligament", "요골신경 깊은 가지", "요골신경 심지"),
+
     # --- 겉근육 ---
     ("Long head of biceps brachii.r", "muscle_sup", "알통 근육(긴 갈래)", "상완이두근 장두"),
     ("Short head of biceps brachii.r", "muscle_sup", "알통 근육(짧은 갈래)", "상완이두근 단두"),
@@ -52,3 +59,7 @@ PARTS = [
     ("Extensor pollicis brevis.r", "muscle_deep", "엄지 펴는 근육(짧은)", "단무지신근"),
     ("Extensor indicis.r", "muscle_deep", "검지 펴는 근육", "시지신근"),
 ]
+
+# 신경(곡선) 반지름(m) — 원본 0.5mm는 너무 가늘어 키움
+CURVE_RADIUS = {"Ulnar nerve.r": 0.0017, "Median nerve.r": 0.0017, "Radial nerve.r": 0.0015,
+                "Superficial branch of radial nerve.r": 0.0010, "Deep branch of radial nerve.r": 0.0010}

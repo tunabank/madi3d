@@ -81,6 +81,15 @@ async function loadGltf(id) {
   return loader.loadAsync(`${BASE}models/${id}.glb`);
 }
 
+// 자르는 면 설정. override: 프리셋의 clip 배열(같은 순서의 거리, null이면 부위 기본값)
+function setClip({ cfg, planes, center }, override) {
+  cfg.clip.forEach(({ n, o }, i) => {
+    // n 방향으로 o 이상 나간 부분을 자름: 보이는 쪽은 -n·(p-center) + o >= 0
+    const normal = new THREE.Vector3(...n).negate();
+    planes[i].set(normal, (override?.[i] ?? o) - normal.dot(center));
+  });
+}
+
 async function loadRegion(cfg) {
   if (loaded.has(cfg.id)) return loaded.get(cfg.id);
   loadingEl.classList.remove('hidden');
@@ -113,11 +122,7 @@ async function loadRegion(cfg) {
   const box = new THREE.Box3();
   for (const id of cfg.centerIds) for (const m of parts.get(id)?.meshes || []) box.expandByObject(m);
   const center = box.getCenter(new THREE.Vector3());
-  cfg.clip.forEach(({ n, o }, i) => {
-    // n 방향으로 o 이상 나간 부분을 자름: 보이는 쪽은 -n·(p-center) + o >= 0
-    const normal = new THREE.Vector3(...n).negate();
-    planes[i].set(normal, o - normal.dot(center));
-  });
+  setClip({ cfg, planes, center });
 
   gltf.scene.visible = false;
   scene.add(gltf.scene);
@@ -134,6 +139,7 @@ async function loadRegion(cfg) {
 function refresh() {
   const R = state.region; if (!R) return;
   const pr = state.preset;
+  setClip(R, pr?.clip);
   const hi = new Set(pr?.highlight || []);
   if (R.anim?.hotActive) for (const id of R.anim.hotIds) hi.add(id); // 움직임 중 통증 구간이면 빨갛게
   const hiMat = pr?.highlightMaterial || null;

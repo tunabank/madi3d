@@ -39,6 +39,11 @@ PARTS = [
     ("Spinal dura", "ligament", "신경 주머니(척수막)", "경막(경막낭)"),
     *both("Spinal ganglion", "ligament", "신경 뿌리 마디", "척수신경절"),
 
+    # --- 신경 ---
+    ("Cauda equina", "ligament", "허리 신경다발", "마미(요천추 신경근)"),
+    *both("Sciatic nerve", "ligament", "다리로 가는 큰 신경(좌골신경)", "좌골신경"),
+    *both("Femoral nerve", "ligament", "허벅지 앞 신경(대퇴신경)", "대퇴신경"),
+
     # --- 겉근육 ---
     *both("Iliocostalis lumborum muscle", "muscle_sup", "허리 세움 근육(바깥)", "요장늑근(척추기립근)"),
     *both("Longissimus thoracis muscle", "muscle_sup", "허리 세움 근육(가운데)", "흉최장근(척추기립근)"),
@@ -56,3 +61,7 @@ PARTS = [
     *both("Gluteus minimus muscle", "muscle_deep", "엉덩이 깊은 근육", "소둔근"),
     *both("Piriformis muscle", "muscle_deep", "엉덩이 속 근육", "이상근"),
 ]
+
+# 신경(곡선) 반지름(m) — 좌골신경은 원본 곡선에 굵기 배율이 따로 있어 거의 그대로, 나머지는 키움
+CURVE_RADIUS = {"Sciatic nerve.r": 0.0006, "Sciatic nerve.l": 0.0006, "Femoral nerve.r": 0.0018, "Femoral nerve.l": 0.0018,
+                "Cauda equina": 0.0011}

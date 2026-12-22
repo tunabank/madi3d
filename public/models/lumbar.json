@@ -350,6 +350,56 @@
   ]
  },
  {
+  "id": "Cauda_equina",
+  "en": "Cauda equina",
+  "layer": "ligament",
+  "easy": "허리 신경다발",
+  "ko": "마미(요천추 신경근)",
+  "materials": [
+   "Nerve"
+  ]
+ },
+ {
+  "id": "Sciatic_nerve",
+  "en": "Sciatic nerve",
+  "layer": "ligament",
+  "easy": "다리로 가는 큰 신경(좌골신경)",
+  "ko": "좌골신경",
+  "materials": [
+   "Nerve-1"
+  ]
+ },
+ {
+  "id": "Sciatic_nerve_L",
+  "en": "Sciatic nerve L",
+  "layer": "ligament",
+  "easy": "다리로 가는 큰 신경(좌골신경)",
+  "ko": "좌골신경",
+  "materials": [
+   "Nerve-1"
+  ]
+ },
+ {
+  "id": "Femoral_nerve",
+  "en": "Femoral nerve",
+  "layer": "ligament",
+  "easy": "허벅지 앞 신경(대퇴신경)",
+  "ko": "대퇴신경",
+  "materials": [
+   "Nerve-2"
+  ]
+ },
+ {
+  "id": "Femoral_nerve_L",
+  "en": "Femoral nerve L",
+  "layer": "ligament",
+  "easy": "허벅지 앞 신경(대퇴신경)",
+  "ko": "대퇴신경",
+  "materials": [
+   "Nerve-2"
+  ]
+ },
+ {
   "id": "Iliocostalis_lumborum_muscle",
   "en": "Iliocostalis lumborum muscle",
   "layer": "muscle_sup",

@@ -123,6 +123,56 @@
   ]
  },
  {
+  "id": "Ulnar_nerve",
+  "en": "Ulnar nerve",
+  "layer": "ligament",
+  "easy": "팔꿈치 안쪽 신경(척골신경)",
+  "ko": "척골신경",
+  "materials": [
+   "Nerve-6"
+  ]
+ },
+ {
+  "id": "Median_nerve",
+  "en": "Median nerve",
+  "layer": "ligament",
+  "easy": "팔 가운데 신경(정중신경)",
+  "ko": "정중신경",
+  "materials": [
+   "Nerve-2"
+  ]
+ },
+ {
+  "id": "Radial_nerve",
+  "en": "Radial nerve",
+  "layer": "ligament",
+  "easy": "팔 바깥쪽 신경(요골신경)",
+  "ko": "요골신경",
+  "materials": [
+   "Nerve-1"
+  ]
+ },
+ {
+  "id": "Superficial_branch_of_radial_nerve",
+  "en": "Superficial branch of radial nerve",
+  "layer": "ligament",
+  "easy": "요골신경 얕은 가지",
+  "ko": "요골신경 천지",
+  "materials": [
+   "Nerve-1"
+  ]
+ },
+ {
+  "id": "Deep_branch_of_radial_nerve",
+  "en": "Deep branch of radial nerve",
+  "layer": "ligament",
+  "easy": "요골신경 깊은 가지",
+  "ko": "요골신경 심지",
+  "materials": [
+   "Nerve-1"
+  ]
+ },
+ {
   "id": "Long_head_of_biceps_brachii",
   "en": "Long head of biceps brachii",
   "layer": "muscle_sup",

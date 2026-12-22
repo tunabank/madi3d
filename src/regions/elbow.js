@@ -31,6 +31,19 @@ const PRESETS = [
     desc: '팔꿈치 안쪽 뼈(내측상과)에 함께 붙는 손목 굽히는 근육·아래팔 돌리는 근육의 힘줄이 상하는 병이에요. 원회내근과 요측수근굴근이 가장 흔히 관여하고, 손목 굽히기와 아래팔을 안쪽으로 돌리는 동작을 반복할 때 생겨요. 테니스엘보보다는 드물어요.',
   },
   {
+    id: 'cubital',
+    en: 'Cubital tunnel syndrome (ulnar neuropathy)',
+    title: '주관증후군',
+    sub: '팔꿈치 척골신경 압박',
+    stage: 1,
+    noGhost: true,
+    ghost: ['Medial_head_of_triceps_brachii'],
+    highlight: ['Ulnar_nerve'],
+    view: [0.8, 0.1, -0.6],
+    dist: 0.42,
+    desc: '척골신경(빨간색)은 팔꿈치 안쪽 뼈(내측상과) 뒤의 좁은 길을 지나가요. 팔꿈치를 오래 굽히고 있거나 책상에 대고 기대면 여기서 신경이 눌려, 새끼손가락과 약지가 저리고 손힘이 약해질 수 있어요. 팔 신경이 눌리는 병 중 손목터널증후군 다음으로 흔해요.',
+  },
+  {
     id: 'ucl',
     en: 'Ulnar collateral ligament (UCL) injury',
     title: '팔꿈치 안쪽 인대 손상',
@@ -74,7 +87,7 @@ export default {
   centerIds: ['Articular_capsule_of_elbow_joint'],
   // 위(위팔) 0.2m, 아래(아래팔) 0.22m 넘는 부분은 자름
   clip: [{ n: [0, 1, 0], o: 0.2 }, { n: [0, -1, 0], o: 0.22 }],
-  ligamentLabel: '인대·관절낭',
+  ligamentLabel: '인대·신경',
   viewDist: 0.75,
   views: [
     ['앞', [-0.2, 0.1, 1]], ['바깥쪽', [-1, 0.1, 0.15]], ['안쪽', [1, 0.1, 0.15]], ['뒤', [-0.1, 0.1, -1]],
